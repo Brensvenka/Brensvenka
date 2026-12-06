@@ -22,12 +22,17 @@ That includes a kingdom full of difficult choices, a digital shelf for my films,
   <a href="https://github.com/Brensvenka/DVD_Archive"><img src="./assets/dvd-archive.png" alt="DVD Archive — my film archive with a retro DVD aesthetic. View the repository." width="380"></a>
   <a href="https://github.com/Brensvenka/Formula-1-Season-2025-Simulator"><img src="./assets/formula-one.png" alt="F1 Season Simulator — my first interactive project, built with Python. View the repository." width="380"></a>
 </p>
+<p>
+  <a href="https://github.com/Brensvenka/dont-forget-to-take-free-epic-games"><img src="./assets/free-epic-games.png" alt="Don't Forget to Take Free Epic Games — a local automation that opens the weekly free Epic game, one click away. View the repository." width="380"></a>
+</p>
 
 **[Screen Addict Freezer](https://github.com/Brensvenka/Screen_Addict_Freezer)** is a personal focus tool I actively use. It restricts social media on my phone, and I unlock access by solving a C++ OOP question on my computer.
 
 **[Long Live the King](https://brensvenka.itch.io/long-live-the-king)** is my narrative game project: choices, dice rolls, and branching paths through a kingdom. Made with Unreal Engine, with scene and character design contributions from Zehranur Çevik.
 
 **[DVD Archive](https://brensvenka.github.io/DVD_Archive/)** brings my Letterboxd archive to a retro DVD shelf. **[F1 Season Simulator](https://github.com/Brensvenka/Formula-1-Season-2025-Simulator)** was my first interactive project.
+
+**[Don't Forget to Take Free Epic Games](https://github.com/Brensvenka/dont-forget-to-take-free-epic-games)** is a small Docker automation that remembers Epic's weekly free game for me and opens the checkout, so all that's left is one click.
 
 ### What I'm exploring
 
